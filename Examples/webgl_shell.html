@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Immediate-Renderer — WebGL smoke</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #18181c;
+        overflow: hidden;
+      }
+      /* The canvas must not have any border or padding or pixel coords shift. */
+      canvas {
+        display: block;
+        border: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="canvas" width="1280" height="900" oncontextmenu="event.preventDefault()"></canvas>
+    <script>
+      var Module = {
+        canvas: document.getElementById('canvas'),
+        print: function () {
+          console.log.apply(console, arguments);
+        },
+        printErr: function () {
+          console.error.apply(console, arguments);
+        },
+      };
+    </script>
+    {{{ SCRIPT }}}
+  </body>
+</html>

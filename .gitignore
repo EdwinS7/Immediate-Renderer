@@ -1,0 +1,26 @@
+# Build directories
+build/
+build-test/
+build-web/
+build-dbg/
+Bin/
+out/
+cmake-build-*/
+
+# Generated solutions / project files
+*.sln
+*.suo
+
+# Logs and junk
+_build_log.txt
+*.log
+nul
+
+# IDE / editor
+.vs/
+.idea/
+*.user
+
+# Capture artifacts
+*.bmp
+*.png
